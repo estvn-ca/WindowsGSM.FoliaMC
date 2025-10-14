@@ -18,9 +18,9 @@ A plugin for adding, creating, and managing **Folia** Minecraft servers in Windo
 
 ## Installation
 
-Place /FoliaMc.cs/ folder containing files `FoliaMC.cs`, `icon.png`, `author.png` files in `WindowsGSM/plugins/`.  
-Reload the plugins WindowsGSM or restart WindowsGSM if they do not appear.  
-Enable `Embed Console` option to see the server console output in the WindowsGSM manager.  
+1. Place /FoliaMc.cs/ folder containing files `FoliaMC.cs`, `icon.png`, `author.png` files in `WindowsGSM/plugins/`.  
+2. Reload the plugins WindowsGSM or restart WindowsGSM if they do not appear.  
+3. Enable `Embed Console` option to see the server console output in the WindowsGSM manager.  
 
 ---
 
